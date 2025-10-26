@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Digital Detox",
+  "version": "3.1",
+  "description": "Pause before opening distracting websites. Supports custom blocklist.",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Digital Detox",
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["detox.html", "detox.js", "style.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
